@@ -19,6 +19,7 @@ I'm moving from crypto and equities research into AI engineering. I'm currently 
 
 ### Repos to look at
 - [crypto-market-explorer](https://github.com/simonlivson/crypto-market-explorer): my hackathon project on crypto cycles, altseasons and coins that break away from Bitcoin, with a [live Streamlit dashboard](https://crypto-market-explorer.streamlit.app/)
+- [Kaggle Titanic](https://github.com/simonlivson/kaggle-titanic): beginner gradient-boosting pipeline (public score 0.77033)
 - [llm-as-judge-evals](https://github.com/simonlivson/llm-as-judge-evals): using one Gemini model to grade another, to measure prompt quality on crypto questions, with a [write-up on Medium](https://medium.com/@simon.livson/i-used-one-ai-to-grade-another-a-beginners-guide-to-llm-as-judge-5eda1d0177ee)
 - [claude-skills](https://github.com/simonlivson/claude-skills): reusable Claude Skills, starting with a crypto whitepaper research-note skill
 - [Prompt Eval Lab](https://github.com/simonlivson/claude-skills/tree/main/prompt-eval-lab): A/B tests two prompts, with Claude grading each answer against a pass/fail rubric (structured prompt won 47/50 vs 18/50)
